@@ -1,0 +1,4 @@
+### 11) Preflight OPTIONS for /api/patients (should NOT be 404)
+OPTIONS http://localhost:8080/api/patients
+Origin: http://localhost:3000
+Access-Control-Request-Method: POST
